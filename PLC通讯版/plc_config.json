@@ -1,0 +1,18 @@
+{
+  "enabled": false,
+  "protocol": "tcp_ouc",
+  "ip": "192.168.8.8",
+  "local_ip": "192.168.8.10",
+  "port": 2000,
+  "unit_id": 1,
+  "register_address": 0,
+  "send_interval_sec": 0.2,
+  "timeout_sec": 0.5,
+  "control_enabled": true,
+  "max_targets": 8,
+  "db_number": 1,
+  "db_start": 0,
+  "rack": 0,
+  "slot": 1,
+  "log_file": "plc_comm.log"
+}

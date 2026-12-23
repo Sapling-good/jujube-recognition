@@ -1,0 +1,6 @@
+train: splits/train.txt
+val: splits/val.txt
+test: splits/test.txt
+
+names:
+  0: jujube

@@ -1,0 +1,18 @@
+# Python 3.10（在 3.10.10 下验证）
+# 说明：ultralytics 会自动安装 PyTorch；需要 GPU 训练时请按 https://pytorch.org 安装 CUDA 版 PyTorch。
+
+ultralytics>=8.4.0
+opencv-python>=4.8.1,<4.11
+numpy>=1.26.4,<2.0
+pillow>=10.4.0
+pyyaml>=6.0
+openpyxl>=3.1.5
+
+# RealSense 深度相机（RGB + 深度对齐）
+pyrealsense2>=2.55
+
+# 可选：S7 直连备用协议（python-snap7）
+python-snap7>=3.1.0
+
+# 可选：检测 ONNX 模型（检测青枣.py）
+onnxruntime>=1.20

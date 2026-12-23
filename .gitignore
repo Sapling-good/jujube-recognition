@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 运行产物与日志
+*.log
+plc_comm.log
+PLC通讯版/拍照/
+PLC通讯版/前置摄像头截图/
+PLC通讯版/识别结果/
+runs/
+图片素材/
+深度图/
+
+# 数据集图片（体积大，通过 GitHub Releases 分发）
+果子数据集/images/
+果子数据集/splits/
+果子数据集/labels.cache
+
+# 自动下载的 Ultralytics 基础权重
+yolov8n.pt
+*.onnx
+
+# 待上传到 GitHub Releases 的发布包（不进 git）
+release/
+*.zip
+*.7z
+*.rar
