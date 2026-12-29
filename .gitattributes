@@ -9,3 +9,7 @@
 *.jpg binary
 *.png binary
 *.pt binary
+*.ap17 binary
+*.plf binary
+*.pma15_0 binary
+PLC程序/** binary
